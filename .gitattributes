@@ -1,3 +1,0 @@
-*.py linguist-language=Python
-tests/** linguist-language=Python
-*.md linguist-documentation
