@@ -1,30 +1,44 @@
-# PYTHOn-CODeWar
+# Task Manager CLI
 
-Python practice solutions for Codewars kata.
+A command-line task management app built with Python. Demonstrates structured error handling with `try / except / else / finally`, input validation, and type hints.
 
-## Solutions
+## Features
 
-- `even_or_odd(number: int) -> str`  
-  Returns `"Even"` for even numbers, otherwise `"Odd"`.
+- **Add tasks** with empty-input validation
+- **View tasks** with numbered list display
+- **Delete tasks** by number with range and type checking
+- **Graceful exit** handling (menu quit and `Ctrl+C`)
+- Comprehensive **error handling** at every user-input boundary
 
-- `number_to_string(num: int) -> str`  
-  Converts an integer to a string.
+## Tech Stack
 
-- `no_space(x: str) -> str`  
-  Removes all spaces from a string.
+- Python 3.10+ (modern type hints: `list[str]`, `int | None`)
+- pytest (unit tests)
 
-- `get_count(input_str: str) -> int`  
-  Counts lowercase vowels (`a, e, i, o, u`) in a string.
-
-## Run locally
+## Run Locally
 
 ```bash
-python3 codewars_solutions.py
+# Clone the repo
+git clone https://github.com/Pr1nc3B33/MyToDoApp.git
+cd MyToDoApp
+
+# Run the app
+python To_Do_App.py
 ```
 
-## Run tests
+## Run Tests
 
 ```bash
-python3 -m pip install -U pytest
-python3 -m pytest -q
+pip install pytest
+python -m pytest -v
+```
+
+## Project Structure
+
+```
+├── To_Do_App.py          # Main application
+├── tests/
+│   └── test_To_Do_App.py # Unit tests (pytest + monkeypatch)
+├── .gitignore
+└── README.md
 ```
